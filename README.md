@@ -10,31 +10,13 @@ This folder is a static site for **GitHub Pages**. The same page runs in three w
 
 All data is **synthetic** and lives in `data/` (100 stores, 800 SKU variants, ~35.7k store-SKU rows, 416 past transfers). Transfer orders are simulated and saved only in each viewer's browser.
 
-## 1. Publish on GitHub Pages
+## Published on GitHub Pages: 
 
-1. Create a **public** repository named `aurel-stocksense`.
-2. Upload everything in this folder to the root of the repository, including the hidden `.nojekyll` file.
-3. Go to **Settings → Pages**. Under *Build and deployment*, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
-4. After a minute or two, open `https://YOUR-GITHUB-USERNAME.github.io/aurel-stocksense/`. The app should load on its own.
+ open `https://aashishcherian.github.io/aurel-stocksense/`. The app should load on its own.
 
 If you use a different repository name, the URL changes to match; update it in step 2 below too.
 
-## 2. Point the extension manifest at your site
 
-Open `aurel-stocksense.trex` in a text editor and replace:
-
-- `YOUR-GITHUB-USERNAME` (two places) with your GitHub username;
-- `you@example.com` with a contact email.
-
-Keep the URL on `https://` and ending in `/`.
-
-## 3. Add it to a Tableau Public dashboard
-
-1. In **Tableau Public** (desktop app), connect to a data source. `data/stores.csv` works; Tableau Public needs one for the workbook.
-2. Build any simple sheet, then create a **Dashboard**. Set its size (for example *Fixed* 1400 × 900, or *Automatic*).
-3. Drag the **Extension** object onto the dashboard, choose **Access Local Extensions**, and select `aurel-stocksense.trex`.
-4. When prompted, **Allow** the extension. StockSense loads inside the dashboard object.
-5. Hide the helper sheet if you like, then **File → Save to Tableau Public**.
 
 Viewers are asked to allow the extension the first time they open it.
 
