@@ -1,0 +1,101 @@
+Store ID,Store Name,City,State,Region,Latitude,Longitude,Map X,Map Y,Store Format,Size Index
+ST001,Connaught Place,Delhi NCR,Delhi,North,28.6435,77.096,31.22,28.07,Standard,0.82
+ST002,Saket,Delhi NCR,Delhi,North,28.5235,77.1146,31.22,28.07,Compact,0.68
+ST003,Rajouri Garden,Delhi NCR,Delhi,North,28.5913,77.0972,31.22,28.07,Large,0.81
+ST004,Lajpat Nagar,Delhi NCR,Delhi,North,28.6345,77.2247,31.22,28.07,Compact,0.98
+ST005,Karol Bagh,Delhi NCR,Delhi,North,28.5978,77.1568,31.22,28.07,Flagship,1.28
+ST006,Vasant Kunj,Delhi NCR,Delhi,North,28.5283,77.1914,31.22,28.07,Standard,0.74
+ST007,Pitampura,Delhi NCR,Delhi,North,28.7197,77.1708,31.22,28.07,Flagship,0.94
+ST008,Dwarka,Delhi NCR,Delhi,North,28.5762,77.1725,31.22,28.07,Standard,1.33
+ST009,Sector 18 Noida,Delhi NCR,Uttar Pradesh,North,28.6651,77.2187,31.22,28.07,Standard,0.67
+ST010,Noida Sector 62,Delhi NCR,Uttar Pradesh,North,28.5604,77.2409,31.22,28.07,Standard,1.12
+ST011,Cyber Hub Gurugram,Delhi NCR,Haryana,North,28.6591,77.101,31.22,28.07,Large,1.3
+ST012,Golf Course Road Gurugram,Delhi NCR,Haryana,North,28.7265,77.2953,31.22,28.07,Flagship,0.94
+ST013,Sohna Road Gurugram,Delhi NCR,Haryana,North,28.5988,77.2902,31.22,28.07,Large,0.93
+ST014,Indirapuram Ghaziabad,Delhi NCR,Uttar Pradesh,North,28.5403,77.1541,31.22,28.07,Flagship,1.15
+ST015,Faridabad Sector 15,Delhi NCR,Haryana,North,28.5311,77.265,31.22,28.07,Large,1.02
+ST016,Greater Kailash,Delhi NCR,Delhi,North,28.5548,77.3121,31.22,28.07,Compact,0.8
+ST017,Lower Parel,Mumbai,Maharashtra,West,19.0378,72.9444,16.54,59.22,Flagship,0.81
+ST018,Andheri West,Mumbai,Maharashtra,West,18.9677,72.8357,16.54,59.22,Standard,0.66
+ST019,Bandra West,Mumbai,Maharashtra,West,19.1792,72.8961,16.54,59.22,Standard,0.79
+ST020,Colaba,Mumbai,Maharashtra,West,19.0798,72.9723,16.54,59.22,Standard,0.73
+ST021,Powai,Mumbai,Maharashtra,West,18.9935,72.9388,16.54,59.22,Compact,0.84
+ST022,Malad,Mumbai,Maharashtra,West,19.1003,72.9755,16.54,59.22,Standard,0.93
+ST023,Borivali,Mumbai,Maharashtra,West,19.1994,72.7932,16.54,59.22,Standard,0.68
+ST024,Ghatkopar,Mumbai,Maharashtra,West,18.9713,72.7863,16.54,59.22,Large,1.31
+ST025,Chembur,Mumbai,Maharashtra,West,19.0613,72.7752,16.54,59.22,Standard,1.14
+ST026,Vashi Navi Mumbai,Mumbai,Maharashtra,West,19.0723,72.8203,16.54,59.22,Compact,1.37
+ST027,Thane Viviana,Mumbai,Maharashtra,West,18.9628,72.933,16.54,59.22,Compact,1.28
+ST028,Juhu,Mumbai,Maharashtra,West,19.1445,72.8416,16.54,59.22,Standard,0.99
+ST029,Kharghar,Mumbai,Maharashtra,West,19.0689,72.9889,16.54,59.22,Standard,1.47
+ST030,Indiranagar,Bengaluru,Karnataka,South,13.0329,77.5918,32.51,79.18,Flagship,1.3
+ST031,Koramangala,Bengaluru,Karnataka,South,12.9216,77.6233,32.51,79.18,Compact,0.78
+ST032,Whitefield,Bengaluru,Karnataka,South,12.9397,77.5088,32.51,79.18,Compact,1.43
+ST033,Jayanagar,Bengaluru,Karnataka,South,12.9937,77.5873,32.51,79.18,Flagship,1.44
+ST034,Malleshwaram,Bengaluru,Karnataka,South,13.0609,77.6696,32.51,79.18,Standard,0.82
+ST035,HSR Layout,Bengaluru,Karnataka,South,12.9078,77.6062,32.51,79.18,Flagship,0.68
+ST036,Hebbal,Bengaluru,Karnataka,South,12.9666,77.4866,32.51,79.18,Compact,1.29
+ST037,Electronic City,Bengaluru,Karnataka,South,12.8808,77.5841,32.51,79.18,Compact,0.75
+ST038,MG Road,Bengaluru,Karnataka,South,12.9766,77.6156,32.51,79.18,Large,1.44
+ST039,JP Nagar,Bengaluru,Karnataka,South,13.0313,77.6356,32.51,79.18,Standard,0.96
+ST040,Marathahalli,Bengaluru,Karnataka,South,13.0112,77.5596,32.51,79.18,Compact,1.01
+ST041,Yelahanka,Bengaluru,Karnataka,South,12.9095,77.4854,32.51,79.18,Flagship,1.13
+ST042,T Nagar,Chennai,Tamil Nadu,South,13.0152,80.2029,41.59,78.82,Flagship,1.24
+ST043,Anna Nagar,Chennai,Tamil Nadu,South,12.9741,80.1662,41.59,78.82,Flagship,1.37
+ST044,Velachery,Chennai,Tamil Nadu,South,12.977,80.2071,41.59,78.82,Standard,0.79
+ST045,Adyar,Chennai,Tamil Nadu,South,12.9918,80.3745,41.59,78.82,Compact,1.12
+ST046,Nungambakkam,Chennai,Tamil Nadu,South,13.0183,80.2635,41.59,78.82,Standard,0.77
+ST047,OMR Thoraipakkam,Chennai,Tamil Nadu,South,12.9833,80.2535,41.59,78.82,Standard,0.97
+ST048,Porur,Chennai,Tamil Nadu,South,13.1673,80.163,41.59,78.82,Flagship,0.65
+ST049,Mylapore,Chennai,Tamil Nadu,South,13.1348,80.3421,41.59,78.82,Flagship,0.82
+ST050,Tambaram,Chennai,Tamil Nadu,South,13.0057,80.2577,41.59,78.82,Standard,0.77
+ST051,Park Street,Kolkata,West Bengal,East,22.561,88.4499,69.02,47.81,Flagship,1.0
+ST052,Salt Lake,Kolkata,West Bengal,East,22.6567,88.3721,69.02,47.81,Flagship,1.19
+ST053,Gariahat,Kolkata,West Bengal,East,22.5797,88.2435,69.02,47.81,Flagship,1.43
+ST054,New Town,Kolkata,West Bengal,East,22.6537,88.2799,69.02,47.81,Standard,1.03
+ST055,Elgin Road,Kolkata,West Bengal,East,22.6575,88.4566,69.02,47.81,Large,0.94
+ST056,Behala,Kolkata,West Bengal,East,22.6865,88.3036,69.02,47.81,Standard,0.86
+ST057,Howrah,Kolkata,West Bengal,East,22.6172,88.4153,69.02,47.81,Compact,1.2
+ST058,Dum Dum,Kolkata,West Bengal,East,22.5668,88.2856,69.02,47.81,Large,1.47
+ST059,Ballygunge,Kolkata,West Bengal,East,22.589,88.3701,69.02,47.81,Standard,0.65
+ST060,Banjara Hills,Hyderabad,Telangana,South,17.4102,78.4907,35.56,64.74,Compact,0.74
+ST061,Jubilee Hills,Hyderabad,Telangana,South,17.5006,78.3892,35.56,64.74,Large,0.66
+ST062,Hitech City,Hyderabad,Telangana,South,17.2863,78.5768,35.56,64.74,Standard,0.71
+ST063,Kukatpally,Hyderabad,Telangana,South,17.4837,78.4291,35.56,64.74,Compact,0.64
+ST064,Gachibowli,Hyderabad,Telangana,South,17.2897,78.5278,35.56,64.74,Compact,1.07
+ST065,Secunderabad,Hyderabad,Telangana,South,17.4943,78.419,35.56,64.74,Standard,0.81
+ST066,Kondapur,Hyderabad,Telangana,South,17.365,78.5312,35.56,64.74,Standard,1.01
+ST067,Dilsukhnagar,Hyderabad,Telangana,South,17.493,78.5946,35.56,64.74,Flagship,1.01
+ST068,Koregaon Park,Pune,Maharashtra,West,18.6396,73.9791,19.86,61.05,Flagship,1.08
+ST069,Viman Nagar,Pune,Maharashtra,West,18.5214,73.7718,19.86,61.05,Standard,1.39
+ST070,Aundh,Pune,Maharashtra,West,18.611,73.8287,19.86,61.05,Large,0.99
+ST071,Kothrud,Pune,Maharashtra,West,18.5304,73.8126,19.86,61.05,Compact,0.61
+ST072,Hinjewadi,Pune,Maharashtra,West,18.5961,73.8119,19.86,61.05,Flagship,1.45
+ST073,Camp,Pune,Maharashtra,West,18.4322,73.7677,19.86,61.05,Flagship,1.27
+ST074,Baner,Pune,Maharashtra,West,18.4373,73.8076,19.86,61.05,Large,1.25
+ST075,CG Road,Ahmedabad,Gujarat,West,22.9489,72.6022,15.49,46.34,Standard,1.05
+ST076,SG Highway,Ahmedabad,Gujarat,West,22.9603,72.668,15.49,46.34,Flagship,0.68
+ST077,Satellite,Ahmedabad,Gujarat,West,23.0017,72.5164,15.49,46.34,Flagship,0.9
+ST078,Prahlad Nagar,Ahmedabad,Gujarat,West,22.9314,72.6852,15.49,46.34,Large,1.27
+ST079,Maninagar,Ahmedabad,Gujarat,West,23.0324,72.5526,15.49,46.34,Flagship,0.7
+ST080,Vastrapur,Ahmedabad,Gujarat,West,23.1268,72.6158,15.49,46.34,Large,1.09
+ST081,C-Scheme,Jaipur,Rajasthan,North,26.9903,75.8098,26.41,33.63,Large,0.99
+ST082,Malviya Nagar,Jaipur,Rajasthan,North,26.8,75.7575,26.41,33.63,Flagship,1.41
+ST083,Vaishali Nagar,Jaipur,Rajasthan,North,26.8404,75.7299,26.41,33.63,Flagship,0.92
+ST084,MI Road,Jaipur,Rajasthan,North,26.9244,75.8799,26.41,33.63,Compact,1.27
+ST085,Hazratganj,Lucknow,Uttar Pradesh,North,26.9522,80.8868,43.9,33.82,Large,1.48
+ST086,Gomti Nagar,Lucknow,Uttar Pradesh,North,26.9246,81.0415,43.9,33.82,Flagship,0.76
+ST087,Aliganj,Lucknow,Uttar Pradesh,North,26.9519,81.0178,43.9,33.82,Standard,1.32
+ST088,Sector 17,Chandigarh,Chandigarh,North,30.8174,76.8546,29.76,21.14,Standard,0.74
+ST089,Elante,Chandigarh,Chandigarh,North,30.7783,76.7518,29.76,21.14,Flagship,1.37
+ST090,Sector 35,Chandigarh,Chandigarh,North,30.6634,76.856,29.76,21.14,Standard,0.91
+ST091,Lulu Mall,Kochi,Kerala,South,10.0069,76.3591,28.03,89.12,Large,0.62
+ST092,MG Road Kochi,Kochi,Kerala,South,9.8564,76.2288,28.03,89.12,Flagship,1.47
+ST093,Panampilly Nagar,Kochi,Kerala,South,9.877,76.304,28.03,89.12,Standard,1.21
+ST094,Vijay Nagar,Indore,Madhya Pradesh,West,22.8025,75.8195,26.64,47.32,Flagship,0.7
+ST095,Palasia,Indore,Madhya Pradesh,West,22.8329,75.7829,26.64,47.32,Standard,0.63
+ST096,Rajwada,Indore,Madhya Pradesh,West,22.7432,75.823,26.64,47.32,Standard,0.99
+ST097,GS Road,Guwahati,Assam,East,26.2562,91.6478,80.47,36.14,Compact,0.77
+ST098,Paltan Bazaar,Guwahati,Assam,East,26.0307,91.7247,80.47,36.14,Compact,1.43
+ST099,Saheed Nagar,Bhubaneswar,Odisha,East,20.3092,85.8727,60.41,55.23,Large,0.93
+ST100,Patia,Bhubaneswar,Odisha,East,20.1968,85.8594,60.41,55.23,Standard,1.16

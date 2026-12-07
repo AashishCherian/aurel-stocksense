@@ -1,0 +1,226 @@
+From City,To City,Distance Km,Transit Days,Base Cost,Cost Per Unit,Mode
+Delhi NCR,Delhi NCR,15,0,220,12,Local courier
+Delhi NCR,Mumbai,1400,3,970,31,Surface express
+Delhi NCR,Bengaluru,2122,4,1270,39,Long-haul surface
+Delhi NCR,Chennai,2142,4,1280,40,Long-haul surface
+Delhi NCR,Kolkata,1590,3,1050,33,Surface express
+Delhi NCR,Hyderabad,1530,3,1020,32,Surface express
+Delhi NCR,Pune,1431,3,980,31,Surface express
+Delhi NCR,Ahmedabad,946,3,780,25,Surface express
+Delhi NCR,Jaipur,287,1,500,17,Surface express
+Delhi NCR,Lucknow,509,2,590,20,Surface express
+Delhi NCR,Chandigarh,292,1,500,18,Surface express
+Delhi NCR,Kochi,2537,4,1450,44,Long-haul surface
+Delhi NCR,Indore,816,2,720,24,Surface express
+Delhi NCR,Guwahati,1781,4,1130,35,Long-haul surface
+Delhi NCR,Bhubaneswar,1548,3,1030,33,Surface express
+Mumbai,Delhi NCR,1400,3,970,31,Surface express
+Mumbai,Mumbai,15,0,220,12,Local courier
+Mumbai,Bengaluru,1031,3,810,26,Surface express
+Mumbai,Chennai,1261,3,910,29,Surface express
+Mumbai,Kolkata,2018,4,1230,38,Long-haul surface
+Mumbai,Hyderabad,758,2,700,23,Surface express
+Mumbai,Pune,147,1,440,16,Surface express
+Mumbai,Ahmedabad,536,2,610,20,Surface express
+Mumbai,Jaipur,1122,3,850,27,Surface express
+Mumbai,Lucknow,1458,3,990,31,Surface express
+Mumbai,Chandigarh,1651,3,1070,34,Surface express
+Mumbai,Kochi,1319,3,930,30,Surface express
+Mumbai,Indore,622,2,640,21,Surface express
+Mumbai,Guwahati,2545,4,1450,45,Long-haul surface
+Mumbai,Bhubaneswar,1661,3,1080,34,Surface express
+Bengaluru,Delhi NCR,2122,4,1270,39,Long-haul surface
+Bengaluru,Mumbai,1031,3,810,26,Surface express
+Bengaluru,Bengaluru,15,0,220,12,Local courier
+Bengaluru,Chennai,355,2,530,18,Surface express
+Bengaluru,Kolkata,1904,4,1180,37,Long-haul surface
+Bengaluru,Hyderabad,611,2,640,21,Surface express
+Bengaluru,Pune,897,2,760,25,Surface express
+Bengaluru,Ahmedabad,1509,3,1010,32,Surface express
+Bengaluru,Jaipur,1905,4,1180,37,Long-haul surface
+Bengaluru,Lucknow,1931,4,1190,37,Long-haul surface
+Bengaluru,Chandigarh,2411,4,1390,43,Long-haul surface
+Bengaluru,Kochi,448,2,570,19,Surface express
+Bengaluru,Indore,1341,3,940,30,Surface express
+Bengaluru,Guwahati,2538,4,1450,44,Long-haul surface
+Bengaluru,Bhubaneswar,1460,3,990,32,Surface express
+Chennai,Delhi NCR,2142,4,1280,40,Long-haul surface
+Chennai,Mumbai,1261,3,910,29,Surface express
+Chennai,Bengaluru,355,2,530,18,Surface express
+Chennai,Chennai,15,0,220,12,Local courier
+Chennai,Kolkata,1657,3,1080,34,Surface express
+Chennai,Hyderabad,629,2,640,22,Surface express
+Chennai,Pune,1115,3,850,27,Surface express
+Chennai,Ahmedabad,1674,3,1080,34,Surface express
+Chennai,Jaipur,1961,4,1200,38,Long-haul surface
+Chennai,Lucknow,1870,4,1170,36,Long-haul surface
+Chennai,Chandigarh,2434,4,1400,43,Long-haul surface
+Chennai,Kochi,682,2,670,22,Surface express
+Chennai,Indore,1426,3,980,31,Surface express
+Chennai,Guwahati,2296,4,1340,42,Long-haul surface
+Chennai,Bhubaneswar,1216,3,890,29,Surface express
+Kolkata,Delhi NCR,1590,3,1050,33,Surface express
+Kolkata,Mumbai,2018,4,1230,38,Long-haul surface
+Kolkata,Bengaluru,1904,4,1180,37,Long-haul surface
+Kolkata,Chennai,1657,3,1080,34,Surface express
+Kolkata,Kolkata,15,0,220,12,Local courier
+Kolkata,Hyderabad,1441,3,990,31,Surface express
+Kolkata,Pune,1921,4,1190,37,Long-haul surface
+Kolkata,Ahmedabad,1975,4,1210,38,Long-haul surface
+Kolkata,Jaipur,1656,3,1080,34,Surface express
+Kolkata,Lucknow,1082,3,830,27,Surface express
+Kolkata,Chandigarh,1786,4,1130,35,Long-haul surface
+Kolkata,Kochi,2325,4,1360,42,Long-haul surface
+Kolkata,Indore,1565,3,1040,33,Surface express
+Kolkata,Guwahati,639,2,650,22,Surface express
+Kolkata,Bhubaneswar,445,2,570,19,Surface express
+Hyderabad,Delhi NCR,1530,3,1020,32,Surface express
+Hyderabad,Mumbai,758,2,700,23,Surface express
+Hyderabad,Bengaluru,611,2,640,21,Surface express
+Hyderabad,Chennai,629,2,640,22,Surface express
+Hyderabad,Kolkata,1441,3,990,31,Surface express
+Hyderabad,Hyderabad,15,0,220,12,Local courier
+Hyderabad,Pune,617,2,640,21,Surface express
+Hyderabad,Ahmedabad,1073,3,830,27,Surface express
+Hyderabad,Jaipur,1335,3,940,30,Surface express
+Hyderabad,Lucknow,1320,3,930,30,Surface express
+Hyderabad,Chandigarh,1822,4,1150,36,Long-haul surface
+Hyderabad,Kochi,1053,3,820,27,Surface express
+Hyderabad,Indore,797,2,710,24,Surface express
+Hyderabad,Guwahati,2046,4,1240,39,Long-haul surface
+Hyderabad,Bhubaneswar,1020,3,810,26,Surface express
+Pune,Delhi NCR,1431,3,980,31,Surface express
+Pune,Mumbai,147,1,440,16,Surface express
+Pune,Bengaluru,897,2,760,25,Surface express
+Pune,Chennai,1115,3,850,27,Surface express
+Pune,Kolkata,1921,4,1190,37,Long-haul surface
+Pune,Hyderabad,617,2,640,21,Surface express
+Pune,Pune,15,0,220,12,Local courier
+Pune,Ahmedabad,632,2,650,22,Surface express
+Pune,Jaipur,1163,3,870,28,Surface express
+Pune,Lucknow,1436,3,980,31,Surface express
+Pune,Chandigarh,1695,3,1090,34,Surface express
+Pune,Kochi,1208,3,890,28,Surface express
+Pune,Indore,624,2,640,21,Surface express
+Pune,Guwahati,2467,4,1420,44,Long-haul surface
+Pune,Bhubaneswar,1549,3,1030,33,Surface express
+Ahmedabad,Delhi NCR,946,3,780,25,Surface express
+Ahmedabad,Mumbai,536,2,610,20,Surface express
+Ahmedabad,Bengaluru,1509,3,1010,32,Surface express
+Ahmedabad,Chennai,1674,3,1080,34,Surface express
+Ahmedabad,Kolkata,1975,4,1210,38,Long-haul surface
+Ahmedabad,Hyderabad,1073,3,830,27,Surface express
+Ahmedabad,Pune,632,2,650,22,Surface express
+Ahmedabad,Ahmedabad,15,0,220,12,Local courier
+Ahmedabad,Jaipur,660,2,660,22,Surface express
+Ahmedabad,Lucknow,1154,3,860,28,Surface express
+Ahmedabad,Chandigarh,1163,3,870,28,Surface express
+Ahmedabad,Kochi,1839,4,1150,36,Long-haul surface
+Ahmedabad,Indore,413,2,550,19,Surface express
+Ahmedabad,Guwahati,2400,4,1390,43,Long-haul surface
+Ahmedabad,Bhubaneswar,1710,4,1100,35,Long-haul surface
+Jaipur,Delhi NCR,287,1,500,17,Surface express
+Jaipur,Mumbai,1122,3,850,27,Surface express
+Jaipur,Bengaluru,1905,4,1180,37,Long-haul surface
+Jaipur,Chennai,1961,4,1200,38,Long-haul surface
+Jaipur,Kolkata,1656,3,1080,34,Surface express
+Jaipur,Hyderabad,1335,3,940,30,Surface express
+Jaipur,Pune,1163,3,870,28,Surface express
+Jaipur,Ahmedabad,660,2,660,22,Surface express
+Jaipur,Jaipur,15,0,220,12,Local courier
+Jaipur,Lucknow,624,2,640,21,Surface express
+Jaipur,Chandigarh,531,2,600,20,Surface express
+Jaipur,Kochi,2304,4,1350,42,Long-haul surface
+Jaipur,Indore,568,2,620,21,Surface express
+Jaipur,Guwahati,1938,4,1190,37,Long-haul surface
+Jaipur,Bhubaneswar,1535,3,1020,32,Surface express
+Lucknow,Delhi NCR,509,2,590,20,Surface express
+Lucknow,Mumbai,1458,3,990,31,Surface express
+Lucknow,Bengaluru,1931,4,1190,37,Long-haul surface
+Lucknow,Chennai,1870,4,1170,36,Long-haul surface
+Lucknow,Kolkata,1082,3,830,27,Surface express
+Lucknow,Hyderabad,1320,3,930,30,Surface express
+Lucknow,Pune,1436,3,980,31,Surface express
+Lucknow,Ahmedabad,1154,3,860,28,Surface express
+Lucknow,Jaipur,624,2,640,21,Surface express
+Lucknow,Lucknow,15,0,220,12,Local courier
+Lucknow,Chandigarh,723,2,680,23,Surface express
+Lucknow,Kochi,2372,4,1380,42,Long-haul surface
+Lucknow,Indore,841,2,730,24,Surface express
+Lucknow,Guwahati,1313,3,930,30,Surface express
+Lucknow,Bhubaneswar,1075,3,830,27,Surface express
+Chandigarh,Delhi NCR,292,1,500,18,Surface express
+Chandigarh,Mumbai,1651,3,1070,34,Surface express
+Chandigarh,Bengaluru,2411,4,1390,43,Long-haul surface
+Chandigarh,Chennai,2434,4,1400,43,Long-haul surface
+Chandigarh,Kolkata,1786,4,1130,35,Long-haul surface
+Chandigarh,Hyderabad,1822,4,1150,36,Long-haul surface
+Chandigarh,Pune,1695,3,1090,34,Surface express
+Chandigarh,Ahmedabad,1163,3,870,28,Surface express
+Chandigarh,Jaipur,531,2,600,20,Surface express
+Chandigarh,Lucknow,723,2,680,23,Surface express
+Chandigarh,Chandigarh,15,0,220,12,Local courier
+Chandigarh,Kochi,2822,4,1570,48,Long-haul surface
+Chandigarh,Indore,1092,3,840,27,Surface express
+Chandigarh,Guwahati,1888,4,1170,37,Long-haul surface
+Chandigarh,Bhubaneswar,1795,4,1130,36,Long-haul surface
+Kochi,Delhi NCR,2537,4,1450,44,Long-haul surface
+Kochi,Mumbai,1319,3,930,30,Surface express
+Kochi,Bengaluru,448,2,570,19,Surface express
+Kochi,Chennai,682,2,670,22,Surface express
+Kochi,Kolkata,2325,4,1360,42,Long-haul surface
+Kochi,Hyderabad,1053,3,820,27,Surface express
+Kochi,Pune,1208,3,890,28,Surface express
+Kochi,Ahmedabad,1839,4,1150,36,Long-haul surface
+Kochi,Jaipur,2304,4,1350,42,Long-haul surface
+Kochi,Lucknow,2372,4,1380,42,Long-haul surface
+Kochi,Chandigarh,2822,4,1570,48,Long-haul surface
+Kochi,Kochi,15,0,220,12,Local courier
+Kochi,Indore,1736,4,1110,35,Long-haul surface
+Kochi,Guwahati,2963,4,1620,50,Long-haul surface
+Kochi,Bhubaneswar,1881,4,1170,37,Long-haul surface
+Indore,Delhi NCR,816,2,720,24,Surface express
+Indore,Mumbai,622,2,640,21,Surface express
+Indore,Bengaluru,1341,3,940,30,Surface express
+Indore,Chennai,1426,3,980,31,Surface express
+Indore,Kolkata,1565,3,1040,33,Surface express
+Indore,Hyderabad,797,2,710,24,Surface express
+Indore,Pune,624,2,640,21,Surface express
+Indore,Ahmedabad,413,2,550,19,Surface express
+Indore,Jaipur,568,2,620,21,Surface express
+Indore,Lucknow,841,2,730,24,Surface express
+Indore,Chandigarh,1092,3,840,27,Surface express
+Indore,Kochi,1736,4,1110,35,Long-haul surface
+Indore,Indore,15,0,220,12,Local courier
+Indore,Guwahati,2014,4,1230,38,Long-haul surface
+Indore,Bhubaneswar,1299,3,930,30,Surface express
+Guwahati,Delhi NCR,1781,4,1130,35,Long-haul surface
+Guwahati,Mumbai,2545,4,1450,45,Long-haul surface
+Guwahati,Bengaluru,2538,4,1450,44,Long-haul surface
+Guwahati,Chennai,2296,4,1340,42,Long-haul surface
+Guwahati,Kolkata,639,2,650,22,Surface express
+Guwahati,Hyderabad,2046,4,1240,39,Long-haul surface
+Guwahati,Pune,2467,4,1420,44,Long-haul surface
+Guwahati,Ahmedabad,2400,4,1390,43,Long-haul surface
+Guwahati,Jaipur,1938,4,1190,37,Long-haul surface
+Guwahati,Lucknow,1313,3,930,30,Surface express
+Guwahati,Chandigarh,1888,4,1170,37,Long-haul surface
+Guwahati,Kochi,2963,4,1620,50,Long-haul surface
+Guwahati,Indore,2014,4,1230,38,Long-haul surface
+Guwahati,Guwahati,15,0,220,12,Local courier
+Guwahati,Bhubaneswar,1082,3,830,27,Surface express
+Bhubaneswar,Delhi NCR,1548,3,1030,33,Surface express
+Bhubaneswar,Mumbai,1661,3,1080,34,Surface express
+Bhubaneswar,Bengaluru,1460,3,990,32,Surface express
+Bhubaneswar,Chennai,1216,3,890,29,Surface express
+Bhubaneswar,Kolkata,445,2,570,19,Surface express
+Bhubaneswar,Hyderabad,1020,3,810,26,Surface express
+Bhubaneswar,Pune,1549,3,1030,33,Surface express
+Bhubaneswar,Ahmedabad,1710,4,1100,35,Long-haul surface
+Bhubaneswar,Jaipur,1535,3,1020,32,Surface express
+Bhubaneswar,Lucknow,1075,3,830,27,Surface express
+Bhubaneswar,Chandigarh,1795,4,1130,36,Long-haul surface
+Bhubaneswar,Kochi,1881,4,1170,37,Long-haul surface
+Bhubaneswar,Indore,1299,3,930,30,Surface express
+Bhubaneswar,Guwahati,1082,3,830,27,Surface express
+Bhubaneswar,Bhubaneswar,15,0,220,12,Local courier
